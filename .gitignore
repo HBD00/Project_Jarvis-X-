@@ -1,0 +1,58 @@
+# Android
+*.apk
+*.obb
+*.so
+build/
+releases/
+.gradle/
+*.iml
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Termux
+proot-distro/
+ubuntu-
+
+# Keys & Secrets
+*.keystore
+*.jks
+.env
+*.pem
+*.key
+
+# IDE
+.vscode/
+.sublime-project
+.sublime-workspace
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
